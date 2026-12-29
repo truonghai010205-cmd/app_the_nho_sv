@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back rotated flashcard -->
+    <path
+        android:fillColor="#A5B4FC"
+        android:pathData="M34,26 L70,22 C73.3,21.6 76.2,24 76.6,27.3 L81,66 C81.4,69.3 79,72.2 75.7,72.6 L39.7,76.6 C36.4,77 33.5,74.6 33.1,71.3 L28.7,32.6 C28.3,29.3 30.7,26.4 34,26 Z" />
+    <!-- Front crisp white flashcard -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,32 L68,32 C71.3,32 74,34.7 74,38 L74,76 C74,79.3 71.3,82 68,82 L32,82 C28.7,82 26,79.3 26,76 L26,38 C26,34.7 28.7,32 32,32 Z" />
+    <!-- Amber lightning / flash mark -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M53,42 L39,59 L49,59 L46,72 L61,54 L51,54 Z" />
+</vector>
