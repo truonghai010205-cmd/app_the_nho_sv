@@ -141,12 +141,4 @@ Khi bật công tắc Dark Mode, toàn bộ giao diện chuyển sang tông Indi
 - [x] Biên dịch Gradle **`BUILD SUCCESSFUL`**, **6/6** unit test PASS, xuất `app-debug.apk` (`15.77 MB`).
 - [x] Đầy đủ **12/12 ảnh chụp màn hình thật** định dạng PNG trong thư mục `images/` và được chèn đúng đường dẫn tương đối trong `nhatky.md`.
 
-### Việc cần làm để hoàn tất nộp bài
-- [ ] Tạo repo **Public** trên tài khoản GitHub cá nhân của **Trương Văn Hải** (ví dụ: `flashsv-android`).
-- [ ] Đẩy toàn bộ mã nguồn từ máy cục bộ lên nhánh `main` của repo vừa tạo và kiểm tra ảnh trong `nhatky.md` hiển thị tốt trên GitHub.
-- [ ] Điền **Google Form nộp bài** trước **23h59 ngày 31/12/2026** (đăng nhập tài khoản Google do trường cấp):
-  - **MSSV:** `K235480106021`
-  - **Họ và tên:** `Trương Văn Hải`
-  - **Ngày sinh:** `2005-02-01`
-  - **Tên sản phẩm:** `ThẻNhớSV - Ứng dụng Flashcard, Trắc nghiệm & Pomodoro`
-  - **Link repo GitHub:** *(dán link repo Public sau khi push)*
+
