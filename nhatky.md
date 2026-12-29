@@ -22,7 +22,7 @@
 ## Bước 1. Xây dựng ý tưởng và tinh chỉnh prompt
 
 ### 1.1. Ý tưởng ban đầu
-Tôi muốn làm một ứng dụng thực tế giúp sinh viên CNTT ôn thi ngay trên điện thoại **không cần mạng Internet**. Ý tưởng **FlashSV** kết hợp 3 công cụ học tập trong một ứng dụng duy nhất:
+Tôi muốn làm một ứng dụng thực tế giúp sinh viên CNTT ôn thi ngay trên điện thoại **không cần mạng Internet**. Ý tưởng **ThẻNhớSV** kết hợp 3 công cụ học tập trong một ứng dụng duy nhất:
 - **Bộ thẻ Flashcard** có sẵn 4 môn học CNTT (24 thẻ tiếng Việt), hỗ trợ thêm/xóa thẻ tùy chỉnh.
 - **Chế độ học tập** gồm lật thẻ 3D (*Active Recall*) và làm trắc nghiệm (*Quiz*) tự sinh đáp án nhiễu.
 - **Đồng hồ tập trung Pomodoro** kèm thống kê tiến độ và biểu đồ cột trực quan.
